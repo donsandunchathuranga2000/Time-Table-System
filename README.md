@@ -1,2 +1,2 @@
-# Time-Table-System
-Time Table system for Universities with clash detect ,hall and lecturer management
+# Time-Tabling-System
+Clash detection, reset password, add courses and more features 
